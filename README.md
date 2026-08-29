@@ -35,4 +35,10 @@ Open the project folder in your code editor (like VS Code).
 
 Open index.html in your browser or use the Live Server extension to run the app.
 
+Contact
+```
+Email: jahirtawhid1988@gmail.com
+
+Linkedin: www.linkedin.com/in/jahirtawhid
+```
 Created as part of web development learning journey.
