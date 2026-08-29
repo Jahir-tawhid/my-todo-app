@@ -27,19 +27,17 @@ todo-app/
 Live :  https://jahir-tawhid.github.io/my-todo-app/
 
 How to Run Locally
-
 Clone this repository:
-
+```
 Bash
 git clone
 Open the project folder in your code editor (like VS Code).
-
 Open index.html in your browser or use the Live Server extension to run the app.
-
-Contact
 ```
+Contact
+
 Email: jahirtawhid1988@gmail.com
 
 Linkedin: www.linkedin.com/in/jahirtawhid
-```
+
 Created as part of web development learning journey.
