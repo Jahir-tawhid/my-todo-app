@@ -26,7 +26,7 @@ todo-app/
 ```
 Live :  https://jahir-tawhid.github.io/my-todo-app/
 
-How to Run Locally:
+How to Run Locally :
 Clone this repository:
 ```
 Bash
