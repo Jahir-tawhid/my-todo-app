@@ -1,0 +1,105 @@
+/* ==========================================
+   1. GLOBAL RESET & BASE STYLES
+   ========================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e2e8f0;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+/* ==========================================
+   2. MAIN APP CONTAINER
+   ========================================== */
+.app {
+  background: #fff;
+  width: 400px;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* ==========================================
+   3. INPUT ROW STYLING
+   ========================================== */
+.input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px;
+  background-color: #ffffff !important;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+#addBtn {
+  padding: 10px 16px;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#addBtn:hover {
+  background-color: #43a047;
+}
+
+/* ==========================================
+   4. TASK LIST & ITEMS STYLING
+   ========================================== */
+#taskList {
+  list-style: none;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.task-text {
+  flex: 1;
+  margin: 0 10px;
+}
+
+/* Style for completed tasks (line-through text) */
+.completed {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.task-buttons button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 6px;
+}
+
+.empty-state {
+  text-align: center;
+  color: #999;
+  padding: 20px 0;
+}
