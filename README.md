@@ -24,13 +24,14 @@ todo-app/
 ├── style.css     # Styling and layout
 └── todo.js       # JavaScript logic and functionality
 ```
+Live :  https://jahir-tawhid.github.io/my-todo-app/
 
 How to Run Locally
 
 Clone this repository:
 
 Bash
-git clone [https://github.com/jahir-tawhid/your-repository-name.git](https://github.com/jahir-tawhid/your-repository-name.git)
+git clone
 Open the project folder in your code editor (like VS Code).
 
 Open index.html in your browser or use the Live Server extension to run the app.
